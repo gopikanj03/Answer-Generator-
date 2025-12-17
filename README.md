@@ -1,4 +1,4 @@
-This project is a **Retrieval Augmented Generation (RAG)** system that answers questions from a given PDF document using embeddings and an LLM.
+This is a **Retrieval Augmented Generation (RAG)** system that answers questions from a given PDF document using embeddings and an LLM.
 
 **API Key Requirement :** 
 
