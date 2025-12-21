@@ -7,7 +7,11 @@ This project uses Groq API for answer generation. You must provide a valid GROQ_
 **Tools and Technologies:**
 
 Python
+
 LangChain
+
 ChromaDB
+
 HuggingFace Sentence Transformers (all-MiniLM-L6-v2)
+
 Groq LLM (Llama-3.1-8b-instant)
